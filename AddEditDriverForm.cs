@@ -94,10 +94,5 @@ namespace MyApp
             DialogResult = DialogResult.OK;
             Close();
         }
-
-        private void AddEditDriverForm_Load(object sender, EventArgs e)
-        {
-
-        }
     }
 }

@@ -23,8 +23,22 @@ namespace WindowsFormsApp1
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Add Order form coming soon!\nUse the Ordering form for now.", "Info",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            var addForm = new AddEditOrderForm();
+            addForm.OrderID = (1000 + dgvOrders.Rows.Count + 1).ToString();
+            if (addForm.ShowDialog(this) == DialogResult.OK)
+            {
+                dgvOrders.Rows.Add(
+                    addForm.OrderID,
+                    addForm.CustomerName,
+                    addForm.Phone,
+                    addForm.Address,
+                    addForm.Items,
+                    addForm.Total,
+                    addForm.Status,
+                    addForm.Driver,
+                    addForm.OrderDate
+                );
+            }
         }
 
         private void btnEdit_Click(object sender, EventArgs e)
@@ -37,8 +51,30 @@ namespace WindowsFormsApp1
             }
 
             var row = dgvOrders.SelectedRows[0];
-            MessageBox.Show($"Editing Order #{row.Cells[0].Value}", "Edit",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            var editForm = new AddEditOrderForm();
+            editForm.SetEditMode(true);
+            editForm.OrderID = row.Cells[0].Value.ToString();
+            editForm.CustomerName = row.Cells[1].Value.ToString();
+            editForm.Phone = row.Cells[2].Value.ToString();
+            editForm.Address = row.Cells[3].Value.ToString();
+            editForm.Items = row.Cells[4].Value.ToString();
+            editForm.Total = row.Cells[5].Value.ToString();
+            editForm.Status = row.Cells[6].Value.ToString();
+            editForm.Driver = row.Cells[7].Value.ToString();
+            editForm.OrderDate = row.Cells[8].Value.ToString();
+
+            if (editForm.ShowDialog(this) == DialogResult.OK)
+            {
+                row.Cells[1].Value = editForm.CustomerName;
+                row.Cells[2].Value = editForm.Phone;
+                row.Cells[3].Value = editForm.Address;
+                row.Cells[4].Value = editForm.Items;
+                row.Cells[5].Value = editForm.Total;
+                row.Cells[6].Value = editForm.Status;
+                row.Cells[7].Value = editForm.Driver;
+                row.Cells[8].Value = editForm.OrderDate;
+                UpdateRowColor(row);
+            }
         }
 
         private void btnStatus_Click(object sender, EventArgs e)
@@ -52,14 +88,14 @@ namespace WindowsFormsApp1
 
             string[] statuses = { "Pending", "Confirmed", "Preparing", "Out for Delivery", "Delivered", "Cancelled" };
             var row = dgvOrders.SelectedRows[0];
-            string currentStatus = row.Cells[5].Value.ToString();
+            string currentStatus = row.Cells[6].Value.ToString();
 
             // Simple cycle through statuses
             int idx = Array.IndexOf(statuses, currentStatus);
             if (idx >= 0 && idx < statuses.Length - 1)
-                row.Cells[5].Value = statuses[idx + 1];
+                row.Cells[6].Value = statuses[idx + 1];
             else
-                row.Cells[5].Value = statuses[0];
+                row.Cells[6].Value = statuses[0];
 
             // Update color
             UpdateRowColor(row);
@@ -67,7 +103,7 @@ namespace WindowsFormsApp1
 
         private void UpdateRowColor(DataGridViewRow row)
         {
-            string status = row.Cells[5].Value.ToString();
+            string status = row.Cells[6].Value.ToString();
             switch (status)
             {
                 case "Delivered":
@@ -97,7 +133,7 @@ namespace WindowsFormsApp1
             if (MessageBox.Show("Cancel this order?", "Confirm",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                dgvOrders.SelectedRows[0].Cells[5].Value = "Cancelled";
+                dgvOrders.SelectedRows[0].Cells[6].Value = "Cancelled";
                 UpdateRowColor(dgvOrders.SelectedRows[0]);
             }
         }
@@ -117,6 +153,11 @@ namespace WindowsFormsApp1
         private void pictureBoxClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void dgvOrders_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

@@ -21,24 +21,17 @@ namespace WindowsFormsApp1
         {
 
         }
-        private void btnAdminLogin_Click(object sender, EventArgs e)
-        {
-            // Open admin login form
-            Loginform login = new Loginform();
-            login.Show();
-            this.Hide();
-        }
+
         private void button1_Click(object sender, EventArgs e)
         {
-            // Open customer ordering form
+            // 1. Initialize the Loginform
             Loginform login = new Loginform();
+
+            // 2. Show the Loginform to the user
             login.Show();
+
+            // 3. Hide the current form (the one with the Order button)
             this.Hide();
-        }
-
-        private void Welcomeform_Load(object sender, EventArgs e)
-        {
-
         }
     }
 }

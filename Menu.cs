@@ -23,8 +23,18 @@ namespace WindowsFormsApp1
 
         private void btnAdd_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Add Menu Item dialog coming soon!", "Info",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            var addForm = new AddEditMenuForm();
+            if (addForm.ShowDialog(this) == DialogResult.OK)
+            {
+                dgvMenu.Rows.Add(
+                    (dgvMenu.Rows.Count + 1).ToString(),
+                    addForm.ItemName,
+                    addForm.Category,
+                    addForm.Price,
+                    addForm.Description,
+                    addForm.Available
+                );
+            }
         }
 
         private void btnEdit_Click(object sender, EventArgs e)
@@ -35,8 +45,24 @@ namespace WindowsFormsApp1
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            MessageBox.Show("Edit Menu Item dialog coming soon!", "Info",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+            var row = dgvMenu.SelectedRows[0];
+            var editForm = new AddEditMenuForm();
+            editForm.SetEditMode(true);
+            editForm.ItemName = row.Cells[1].Value.ToString();
+            editForm.Category = row.Cells[2].Value.ToString();
+            editForm.Price = row.Cells[3].Value.ToString();
+            editForm.Description = row.Cells[4].Value.ToString();
+            editForm.Available = row.Cells[5].Value.ToString();
+
+            if (editForm.ShowDialog(this) == DialogResult.OK)
+            {
+                row.Cells[1].Value = editForm.ItemName;
+                row.Cells[2].Value = editForm.Category;
+                row.Cells[3].Value = editForm.Price;
+                row.Cells[4].Value = editForm.Description;
+                row.Cells[5].Value = editForm.Available;
+            }
         }
 
         private void btnDelete_Click(object sender, EventArgs e)

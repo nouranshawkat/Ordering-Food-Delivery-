@@ -183,7 +183,6 @@ namespace MyApp
             this.Name = "AddEditDriverForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Add Driver";
-            this.Load += new System.EventHandler(this.AddEditDriverForm_Load);
             this.pnlTop.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();

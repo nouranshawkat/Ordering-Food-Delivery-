@@ -19,13 +19,8 @@ namespace WindowsFormsApp1
 
         private void checkBoxPass_CheckedChanged(object sender, EventArgs e)
         {
-            if (checkBoxPass.Checked==false)
-                txtPass.UseSystemPasswordChar = true;
-            else
-            {
-                txtPass.UseSystemPasswordChar = false;
-            }
-}
+            txtPass.UseSystemPasswordChar = !checkBoxPass.Checked;
+        }
 
         private void lblClear_Click(object sender, EventArgs e)
         {
@@ -35,7 +30,7 @@ namespace WindowsFormsApp1
 
         private void pictureBoxClose_Click(object sender, EventArgs e)
         {
-            if (MessageBox.Show("Exit Applicaton", "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            if (MessageBox.Show("Exit Application", "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
             {
                 Application.Exit();
             }
@@ -45,6 +40,7 @@ namespace WindowsFormsApp1
         {
 
         }
+
         private void btnLogin_Click(object sender, EventArgs e)
         {
             // Simple validation

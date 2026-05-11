@@ -54,7 +54,7 @@
             this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelTop.Location = new System.Drawing.Point(0, 0);
             this.panelTop.Name = "panelTop";
-            this.panelTop.Size = new System.Drawing.Size(828, 55);
+            this.panelTop.Size = new System.Drawing.Size(800, 55);
             this.panelTop.TabIndex = 0;
             // 
             // lblTitle
@@ -64,7 +64,7 @@
             this.lblTitle.ForeColor = System.Drawing.Color.White;
             this.lblTitle.Location = new System.Drawing.Point(15, 12);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(326, 34);
+            this.lblTitle.Size = new System.Drawing.Size(234, 34);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "🍴 Menu Management";
             // 
@@ -88,7 +88,7 @@
             this.dgvMenu.RowHeadersWidth = 62;
             this.dgvMenu.RowTemplate.Height = 28;
             this.dgvMenu.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvMenu.Size = new System.Drawing.Size(828, 346);
+            this.dgvMenu.Size = new System.Drawing.Size(800, 346);
             this.dgvMenu.TabIndex = 1;
             // 
             // colID
@@ -121,6 +121,7 @@
             this.colPrice.MinimumWidth = 8;
             this.colPrice.Name = "colPrice";
             this.colPrice.ReadOnly = true;
+            this.colPrice.Width = 100;
             // 
             // colDesc
             // 
@@ -148,7 +149,7 @@
             this.panelBottom.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.panelBottom.Location = new System.Drawing.Point(0, 401);
             this.panelBottom.Name = "panelBottom";
-            this.panelBottom.Size = new System.Drawing.Size(828, 49);
+            this.panelBottom.Size = new System.Drawing.Size(800, 49);
             this.panelBottom.TabIndex = 2;
             // 
             // btnRefresh
@@ -216,7 +217,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(828, 450);
+            this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.dgvMenu);
             this.Controls.Add(this.panelBottom);
             this.Controls.Add(this.panelTop);

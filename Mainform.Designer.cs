@@ -73,11 +73,11 @@ namespace WindowsFormsApp1
             this.btnMenu.Font = new System.Drawing.Font("Century Gothic", 11F, System.Drawing.FontStyle.Bold);
             this.btnMenu.ForeColor = System.Drawing.Color.White;
             this.btnMenu.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnMenu.Location = new System.Drawing.Point(342, 27);
+            this.btnMenu.Location = new System.Drawing.Point(333, 27);
             this.btnMenu.Name = "btnMenu";
-            this.btnMenu.Size = new System.Drawing.Size(80, 40);
+            this.btnMenu.Size = new System.Drawing.Size(89, 40);
             this.btnMenu.TabIndex = 2;
-            this.btnMenu.Text = "Menu";
+            this.btnMenu.Text = " Menu";
             this.btnMenu.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnMenu.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnMenu.UseVisualStyleBackColor = false;
@@ -91,9 +91,9 @@ namespace WindowsFormsApp1
             this.btnDrivers.Font = new System.Drawing.Font("Century Gothic", 11F, System.Drawing.FontStyle.Bold);
             this.btnDrivers.ForeColor = System.Drawing.Color.White;
             this.btnDrivers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDrivers.Location = new System.Drawing.Point(467, 28);
+            this.btnDrivers.Location = new System.Drawing.Point(459, 28);
             this.btnDrivers.Name = "btnDrivers";
-            this.btnDrivers.Size = new System.Drawing.Size(92, 40);
+            this.btnDrivers.Size = new System.Drawing.Size(100, 40);
             this.btnDrivers.TabIndex = 3;
             this.btnDrivers.Text = "Drivers";
             this.btnDrivers.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -109,11 +109,11 @@ namespace WindowsFormsApp1
             this.btnStock.Font = new System.Drawing.Font("Century Gothic", 11F, System.Drawing.FontStyle.Bold);
             this.btnStock.ForeColor = System.Drawing.Color.White;
             this.btnStock.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnStock.Location = new System.Drawing.Point(609, 27);
+            this.btnStock.Location = new System.Drawing.Point(601, 27);
             this.btnStock.Name = "btnStock";
-            this.btnStock.Size = new System.Drawing.Size(81, 40);
+            this.btnStock.Size = new System.Drawing.Size(89, 40);
             this.btnStock.TabIndex = 4;
-            this.btnStock.Text = "Stock";
+            this.btnStock.Text = " Stock";
             this.btnStock.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnStock.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnStock.UseVisualStyleBackColor = false;
@@ -127,11 +127,11 @@ namespace WindowsFormsApp1
             this.btnOrders.Font = new System.Drawing.Font("Century Gothic", 11F, System.Drawing.FontStyle.Bold);
             this.btnOrders.ForeColor = System.Drawing.Color.White;
             this.btnOrders.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnOrders.Location = new System.Drawing.Point(738, 27);
+            this.btnOrders.Location = new System.Drawing.Point(726, 27);
             this.btnOrders.Name = "btnOrders";
-            this.btnOrders.Size = new System.Drawing.Size(87, 40);
+            this.btnOrders.Size = new System.Drawing.Size(99, 40);
             this.btnOrders.TabIndex = 5;
-            this.btnOrders.Text = "Orders";
+            this.btnOrders.Text = " Orders";
             this.btnOrders.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btnOrders.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnOrders.UseVisualStyleBackColor = false;
@@ -169,7 +169,7 @@ namespace WindowsFormsApp1
             this.lblWelcome.AutoSize = true;
             this.lblWelcome.Font = new System.Drawing.Font("Century Gothic", 24F, System.Drawing.FontStyle.Bold);
             this.lblWelcome.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.lblWelcome.Location = new System.Drawing.Point(213, 169);
+            this.lblWelcome.Location = new System.Drawing.Point(113, 159);
             this.lblWelcome.Name = "lblWelcome";
             this.lblWelcome.Size = new System.Drawing.Size(767, 56);
             this.lblWelcome.TabIndex = 0;
@@ -186,16 +186,16 @@ namespace WindowsFormsApp1
             this.panelContent.Location = new System.Drawing.Point(0, 86);
             this.panelContent.Name = "panelContent";
             this.panelContent.Padding = new System.Windows.Forms.Padding(20);
-            this.panelContent.Size = new System.Drawing.Size(1015, 496);
+            this.panelContent.Size = new System.Drawing.Size(1021, 471);
             this.panelContent.TabIndex = 0;
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
             this.panel1.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel1.Location = new System.Drawing.Point(20, 409);
+            this.panel1.Location = new System.Drawing.Point(20, 389);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(975, 67);
+            this.panel1.Size = new System.Drawing.Size(981, 62);
             this.panel1.TabIndex = 8;
             // 
             // Mainform
