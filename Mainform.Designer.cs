@@ -188,6 +188,7 @@ namespace WindowsFormsApp1
             this.panelContent.Padding = new System.Windows.Forms.Padding(20);
             this.panelContent.Size = new System.Drawing.Size(1021, 471);
             this.panelContent.TabIndex = 0;
+            this.panelContent.Paint += new System.Windows.Forms.PaintEventHandler(this.panelContent_Paint);
             // 
             // panel1
             // 
@@ -207,6 +208,7 @@ namespace WindowsFormsApp1
             this.Name = "Mainform";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Yummy - Admin Dashboard";
+            this.Load += new System.EventHandler(this.Mainform_Load);
             this.panelNav.ResumeLayout(false);
             this.panelNav.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).EndInit();

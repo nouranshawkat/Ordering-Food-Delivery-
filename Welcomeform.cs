@@ -33,5 +33,10 @@ namespace WindowsFormsApp1
             // 3. Hide the current form (the one with the Order button)
             this.Hide();
         }
+
+        private void Welcomeform_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

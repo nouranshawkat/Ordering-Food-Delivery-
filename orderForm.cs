@@ -90,14 +90,11 @@ namespace WindowsFormsApp1
             var row = dgvOrders.SelectedRows[0];
             string currentStatus = row.Cells[6].Value.ToString();
 
-            // Simple cycle through statuses
             int idx = Array.IndexOf(statuses, currentStatus);
-            if (idx >= 0 && idx < statuses.Length - 1)
-                row.Cells[6].Value = statuses[idx + 1];
-            else
-                row.Cells[6].Value = statuses[0];
+            row.Cells[6].Value = (idx >= 0 && idx < statuses.Length - 1)
+                ? statuses[idx + 1]
+                : statuses[0];
 
-            // Update color
             UpdateRowColor(row);
         }
 
@@ -157,7 +154,6 @@ namespace WindowsFormsApp1
 
         private void dgvOrders_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
-
         }
     }
 }

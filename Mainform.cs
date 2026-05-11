@@ -62,5 +62,15 @@ namespace WindowsFormsApp1
         {
 
         }
+
+        private void panelContent_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void Mainform_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

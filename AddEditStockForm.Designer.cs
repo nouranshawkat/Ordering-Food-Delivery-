@@ -20,104 +20,186 @@ namespace WindowsFormsApp1
 
         private void InitializeComponent()
         {
-            this.labelItemName = new Label();
-            this.txtItemName = new TextBox();
-            this.labelCategory = new Label();
-            this.txtCategory = new TextBox();
-            this.labelQty = new Label();
-            this.txtQty = new TextBox();
-            this.labelUnit = new Label();
-            this.cboUnit = new ComboBox();
-            this.labelMinLevel = new Label();
-            this.txtMinLevel = new TextBox();
-            this.btnSave = new Button();
-            this.btnCancel = new Button();
-
-            // Form
-            this.ClientSize = new Size(450, 400);
-            this.FormBorderStyle = FormBorderStyle.FixedDialog;
-            this.StartPosition = FormStartPosition.CenterParent;
-            this.Controls.AddRange(new Control[]
-            {
-                this.labelItemName, this.txtItemName,
-                this.labelCategory, this.txtCategory,
-                this.labelQty, this.txtQty,
-                this.labelUnit, this.cboUnit,
-                this.labelMinLevel, this.txtMinLevel,
-                this.btnSave, this.btnCancel
-            });
-
-            // Label Item Name
+            this.labelItemName = new System.Windows.Forms.Label();
+            this.txtItemName = new System.Windows.Forms.TextBox();
+            this.labelCategory = new System.Windows.Forms.Label();
+            this.txtCategory = new System.Windows.Forms.TextBox();
+            this.labelQty = new System.Windows.Forms.Label();
+            this.txtQty = new System.Windows.Forms.TextBox();
+            this.labelUnit = new System.Windows.Forms.Label();
+            this.cboUnit = new System.Windows.Forms.ComboBox();
+            this.labelMinLevel = new System.Windows.Forms.Label();
+            this.txtMinLevel = new System.Windows.Forms.TextBox();
+            this.btnSave = new System.Windows.Forms.Button();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
+            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.flowLayoutPanel1.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // labelItemName
+            // 
             this.labelItemName.AutoSize = true;
+            this.labelItemName.Location = new System.Drawing.Point(25, 60);
+            this.labelItemName.Name = "labelItemName";
+            this.labelItemName.Size = new System.Drawing.Size(97, 20);
+            this.labelItemName.TabIndex = 0;
             this.labelItemName.Text = "Item Name *";
-            this.labelItemName.Location = new Point(25, 60);
-
+            // 
             // txtItemName
+            // 
+            this.txtItemName.Location = new System.Drawing.Point(25, 85);
             this.txtItemName.Name = "txtItemName";
-            this.txtItemName.Location = new Point(25, 85);
-            this.txtItemName.Size = new Size(380, 28);
-
-            // Label Category
+            this.txtItemName.Size = new System.Drawing.Size(380, 26);
+            this.txtItemName.TabIndex = 1;
+            // 
+            // labelCategory
+            // 
             this.labelCategory.AutoSize = true;
+            this.labelCategory.Location = new System.Drawing.Point(25, 120);
+            this.labelCategory.Name = "labelCategory";
+            this.labelCategory.Size = new System.Drawing.Size(73, 20);
+            this.labelCategory.TabIndex = 2;
             this.labelCategory.Text = "Category";
-            this.labelCategory.Location = new Point(25, 120);
-
+            // 
             // txtCategory
+            // 
+            this.txtCategory.Location = new System.Drawing.Point(25, 145);
             this.txtCategory.Name = "txtCategory";
-            this.txtCategory.Location = new Point(25, 145);
-            this.txtCategory.Size = new Size(380, 28);
-
-            // Label Quantity
+            this.txtCategory.Size = new System.Drawing.Size(380, 26);
+            this.txtCategory.TabIndex = 3;
+            // 
+            // labelQty
+            // 
             this.labelQty.AutoSize = true;
+            this.labelQty.Location = new System.Drawing.Point(25, 180);
+            this.labelQty.Name = "labelQty";
+            this.labelQty.Size = new System.Drawing.Size(78, 20);
+            this.labelQty.TabIndex = 4;
             this.labelQty.Text = "Quantity *";
-            this.labelQty.Location = new Point(25, 180);
-
+            // 
             // txtQty
+            // 
+            this.txtQty.Location = new System.Drawing.Point(25, 205);
             this.txtQty.Name = "txtQty";
-            this.txtQty.Location = new Point(25, 205);
-            this.txtQty.Size = new Size(180, 28);
-
-            // Label Unit
+            this.txtQty.Size = new System.Drawing.Size(180, 26);
+            this.txtQty.TabIndex = 5;
+            // 
+            // labelUnit
+            // 
             this.labelUnit.AutoSize = true;
+            this.labelUnit.Location = new System.Drawing.Point(225, 180);
+            this.labelUnit.Name = "labelUnit";
+            this.labelUnit.Size = new System.Drawing.Size(38, 20);
+            this.labelUnit.TabIndex = 6;
             this.labelUnit.Text = "Unit";
-            this.labelUnit.Location = new Point(225, 180);
-
+            // 
             // cboUnit
+            // 
+            this.cboUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboUnit.Items.AddRange(new object[] {
+            "kg",
+            "pcs",
+            "liters",
+            "boxes",
+            "grams"});
+            this.cboUnit.Location = new System.Drawing.Point(225, 205);
             this.cboUnit.Name = "cboUnit";
-            this.cboUnit.DropDownStyle = ComboBoxStyle.DropDownList;
-            this.cboUnit.Location = new Point(225, 205);
-            this.cboUnit.Size = new Size(180, 28);
-            this.cboUnit.Items.AddRange(new object[] { "kg", "pcs", "liters", "boxes", "grams" });
-
-            // Label Min Level
+            this.cboUnit.Size = new System.Drawing.Size(180, 28);
+            this.cboUnit.TabIndex = 7;
+            // 
+            // labelMinLevel
+            // 
             this.labelMinLevel.AutoSize = true;
+            this.labelMinLevel.Location = new System.Drawing.Point(25, 245);
+            this.labelMinLevel.Name = "labelMinLevel";
+            this.labelMinLevel.Size = new System.Drawing.Size(122, 20);
+            this.labelMinLevel.TabIndex = 8;
             this.labelMinLevel.Text = "Min Level (Alert)";
-            this.labelMinLevel.Location = new Point(25, 245);
-
+            // 
             // txtMinLevel
+            // 
+            this.txtMinLevel.Location = new System.Drawing.Point(25, 270);
             this.txtMinLevel.Name = "txtMinLevel";
-            this.txtMinLevel.Location = new Point(25, 270);
-            this.txtMinLevel.Size = new Size(180, 28);
-
+            this.txtMinLevel.Size = new System.Drawing.Size(180, 26);
+            this.txtMinLevel.TabIndex = 9;
+            // 
             // btnSave
+            // 
+            this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(34)))), ((int)(((byte)(139)))), ((int)(((byte)(34)))));
+            this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Location = new System.Drawing.Point(25, 315);
             this.btnSave.Name = "btnSave";
+            this.btnSave.Size = new System.Drawing.Size(180, 40);
+            this.btnSave.TabIndex = 10;
             this.btnSave.Text = "Save";
-            this.btnSave.Location = new Point(25, 315);
-            this.btnSave.Size = new Size(180, 40);
-            this.btnSave.BackColor = Color.FromArgb(34, 139, 34);
-            this.btnSave.ForeColor = Color.White;
-            this.btnSave.FlatStyle = FlatStyle.System;
+            this.btnSave.UseVisualStyleBackColor = false;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
-
+            // 
             // btnCancel
+            // 
+            this.btnCancel.BackColor = System.Drawing.Color.Gray;
+            this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btnCancel.ForeColor = System.Drawing.Color.White;
+            this.btnCancel.Location = new System.Drawing.Point(225, 315);
             this.btnCancel.Name = "btnCancel";
+            this.btnCancel.Size = new System.Drawing.Size(180, 40);
+            this.btnCancel.TabIndex = 11;
             this.btnCancel.Text = "Cancel";
-            this.btnCancel.Location = new Point(225, 315);
-            this.btnCancel.Size = new Size(180, 40);
-            this.btnCancel.BackColor = Color.Gray;
-            this.btnCancel.ForeColor = Color.White;
-            this.btnCancel.FlatStyle = FlatStyle.System;
+            this.btnCancel.UseVisualStyleBackColor = false;
             this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.flowLayoutPanel1.Controls.Add(this.textBox1);
+            this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 0);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(450, 40);
+            this.flowLayoutPanel1.TabIndex = 13;
+            // 
+            // textBox1
+            // 
+            this.textBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.textBox1.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textBox1.Font = new System.Drawing.Font("Calibri", 12F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.ForeColor = System.Drawing.Color.White;
+            this.textBox1.Location = new System.Drawing.Point(3, 3);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.Size = new System.Drawing.Size(435, 30);
+            this.textBox1.TabIndex = 0;
+            this.textBox1.Text = "Edit Stock";
+            this.textBox1.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            // 
+            // AddEditStockForm
+            // 
+            this.ClientSize = new System.Drawing.Size(450, 400);
+            this.Controls.Add(this.flowLayoutPanel1);
+            this.Controls.Add(this.labelItemName);
+            this.Controls.Add(this.txtItemName);
+            this.Controls.Add(this.labelCategory);
+            this.Controls.Add(this.txtCategory);
+            this.Controls.Add(this.labelQty);
+            this.Controls.Add(this.txtQty);
+            this.Controls.Add(this.labelUnit);
+            this.Controls.Add(this.cboUnit);
+            this.Controls.Add(this.labelMinLevel);
+            this.Controls.Add(this.txtMinLevel);
+            this.Controls.Add(this.btnSave);
+            this.Controls.Add(this.btnCancel);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.Name = "AddEditStockForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.flowLayoutPanel1.ResumeLayout(false);
+            this.flowLayoutPanel1.PerformLayout();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
         }
+
+        private FlowLayoutPanel flowLayoutPanel1;
+        private TextBox textBox1;
     }
 }
